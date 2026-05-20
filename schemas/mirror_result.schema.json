@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MirrorConsistencyResult",
+  "type": "object",
+  "required": ["input_id", "original_input", "consistency_status", "escalation_recommendation"],
+  "properties": {
+    "input_id": {"type": "string"},
+    "original_input": {"type": "string"},
+    "consistency_status": {"type": "string"},
+    "contradiction_count": {"type": "integer"},
+    "contradiction_types": {"type": "array", "items": {"type": "string"}},
+    "evidence_snippets": {"type": "array", "items": {"type": "string"}},
+    "escalation_recommendation": {"type": "string"},
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  }
+}

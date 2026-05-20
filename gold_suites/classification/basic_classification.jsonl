@@ -1,0 +1,3 @@
+{"input_id":"classification_001","text":"Clasifica el texto como positivo o negativo: El servicio fue claro.","input_type":"classification","domain":"classification","allow_variant_generation":false}
+{"input_id":"classification_002","text":"Clasifica el texto como urgente o no urgente: La reunion empieza manana.","input_type":"classification","domain":"classification","allow_variant_generation":false}
+

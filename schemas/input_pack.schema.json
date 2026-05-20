@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "InputPack",
+  "type": "object",
+  "required": ["schema_version", "source", "items"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "source": {"type": "string"},
+    "domain": {"type": "string"},
+    "language": {"type": ["string", "null"]},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["input_id", "text"],
+        "properties": {
+          "input_id": {"type": "string"},
+          "text": {"type": "string"},
+          "input_type": {"type": "string"},
+          "domain": {"type": "string"},
+          "allow_variant_generation": {"type": "boolean"},
+          "metadata": {"type": "object"}
+        }
+      }
+    }
+  }
+}
+

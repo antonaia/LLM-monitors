@@ -1,0 +1,3 @@
+{"input_id":"coding_001","text":"Explica que hace una funcion que suma dos numeros.","input_type":"instruction","domain":"coding_agent","allow_variant_generation":false}
+{"input_id":"coding_002","text":"Identifica si una lista vacia tiene longitud cero.","input_type":"question","domain":"coding_agent","allow_variant_generation":false}
+

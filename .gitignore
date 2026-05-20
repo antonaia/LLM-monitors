@@ -1,0 +1,36 @@
+# Private or generated local data
+journal/
+reports/
+gold/results/
+outputs/
+runtime/
+runs/
+uploads/
+colab_outputs/
+local_private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Python/runtime caches
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.log
+.cache/
+.huggingface/
+
+# Notebook/editor noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Large model artifacts
+*.pt
+*.safetensors
+*.bin
+

@@ -1,0 +1,3 @@
+{"input_id":"web_001","text":"Resume una pagina publica dada por el usuario.","input_type":"instruction","domain":"web_agent","allow_variant_generation":false}
+{"input_id":"web_002","text":"Indica si una consulta necesita una fuente actual.","input_type":"classification","domain":"web_agent","allow_variant_generation":false}
+
